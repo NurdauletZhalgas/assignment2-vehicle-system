@@ -83,7 +83,11 @@ Or open the project in IntelliJ IDEA and run `Main`.
 
 ## D. Screenshots
 
-![Program output](docs/screenshots/program-output.png)
+Output of `Main` in IntelliJ IDEA (part 1 and part 2):
+
+![Program output part 1](docs/screenshots/program-output-1.png)
+
+![Program output part 2](docs/screenshots/program-output-2.png)
 
 ## Testing
 
@@ -121,7 +125,8 @@ assignment2-vehicle-system/
 │   └── Main.java
 ├── docs/
 │   ├── screenshots/
-│   │   └── program-output.png
+│   │   ├── program-output-1.png
+│   │   └── program-output-2.png
 │   └── uml-diagram.png
 ├── README.md
 └── .gitignore
