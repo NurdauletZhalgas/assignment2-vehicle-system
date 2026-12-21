@@ -2,6 +2,7 @@
 public abstract class Vehicle {
     protected String brand;
     protected int year;
+    private Driver driver;
 
     public Vehicle(String brand, int year) {
         setBrand(brand);
@@ -15,6 +16,19 @@ public abstract class Vehicle {
     public void displayInfo() {
         System.out.println("Brand: " + brand);
         System.out.println("Year: " + year);
+    }
+
+    public void displayDriver() {
+        if (driver != null) {
+            driver.displayDriverInfo();
+        } else {
+            System.out.println("No driver assigned");
+        }
+    }
+
+    // default access - only classes from the same package can use it
+    boolean hasDriver() {
+        return driver != null;
     }
 
     public String getBrand() {
@@ -38,5 +52,13 @@ public abstract class Vehicle {
             throw new IllegalArgumentException("Year is not valid");
         }
         this.year = year;
+    }
+
+    public Driver getDriver() {
+        return driver;
+    }
+
+    public void setDriver(Driver driver) {
+        this.driver = driver;
     }
 }
